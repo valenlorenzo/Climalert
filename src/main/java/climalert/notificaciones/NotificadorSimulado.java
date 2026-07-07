@@ -1,6 +1,6 @@
-package ar.edu.utn.climalert.notificaciones;
+package climalert.notificaciones;
 
-import ar.edu.utn.climalert.dominio.Alerta;
+import climalert.dominio.Alerta;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;

@@ -1,9 +1,9 @@
-package ar.edu.utn.climalert.tareas;
+package climalert.tareas;
 
-import ar.edu.utn.climalert.dominio.Clima;
-import ar.edu.utn.climalert.meteorologia.ClimaNoDisponibleException;
-import ar.edu.utn.climalert.meteorologia.ServicioMeteorologico;
-import ar.edu.utn.climalert.repositorios.RepositorioDeClimas;
+import climalert.dominio.Clima;
+import climalert.meteorologia.ClimaNoDisponibleException;
+import climalert.meteorologia.ServicioMeteorologico;
+import climalert.repositorios.RepositorioDeClimas;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.scheduling.annotation.Scheduled;

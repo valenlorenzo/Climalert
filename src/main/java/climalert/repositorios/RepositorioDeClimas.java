@@ -1,6 +1,6 @@
-package ar.edu.utn.climalert.repositorios;
+package climalert.repositorios;
 
-import ar.edu.utn.climalert.dominio.Clima;
+import climalert.dominio.Clima;
 import org.springframework.stereotype.Repository;
 
 import java.util.ArrayList;

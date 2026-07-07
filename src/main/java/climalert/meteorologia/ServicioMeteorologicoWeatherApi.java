@@ -1,6 +1,6 @@
-package ar.edu.utn.climalert.meteorologia;
+package climalert.meteorologia;
 
-import ar.edu.utn.climalert.dominio.Clima;
+import climalert.dominio.Clima;
 import com.fasterxml.jackson.databind.JsonNode;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;

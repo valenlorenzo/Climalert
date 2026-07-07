@@ -1,4 +1,4 @@
-package ar.edu.utn.climalert.meteorologia;
+package climalert.meteorologia;
 
 public class ClimaNoDisponibleException extends RuntimeException {
 

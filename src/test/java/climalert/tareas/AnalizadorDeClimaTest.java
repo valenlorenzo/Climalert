@@ -1,10 +1,10 @@
-package ar.edu.utn.climalert.tareas;
+package climalert.tareas;
 
-import ar.edu.utn.climalert.alertas.CriterioTemperaturaYHumedad;
-import ar.edu.utn.climalert.dominio.Alerta;
-import ar.edu.utn.climalert.dominio.Clima;
-import ar.edu.utn.climalert.notificaciones.Notificador;
-import ar.edu.utn.climalert.repositorios.RepositorioDeClimas;
+import climalert.alertas.CriterioTemperaturaYHumedad;
+import climalert.dominio.Alerta;
+import climalert.dominio.Clima;
+import climalert.notificaciones.Notificador;
+import climalert.repositorios.RepositorioDeClimas;
 import org.junit.jupiter.api.Test;
 
 import java.time.LocalDateTime;

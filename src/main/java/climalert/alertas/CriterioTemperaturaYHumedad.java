@@ -1,6 +1,6 @@
-package ar.edu.utn.climalert.alertas;
+package climalert.alertas;
 
-import ar.edu.utn.climalert.dominio.Clima;
+import climalert.dominio.Clima;
 import org.springframework.stereotype.Component;
 
 @Component

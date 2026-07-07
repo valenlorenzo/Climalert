@@ -1,4 +1,4 @@
-package ar.edu.utn.climalert.dominio;
+package climalert.dominio;
 
 import java.time.LocalDateTime;
 
